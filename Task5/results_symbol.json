@@ -1,0 +1,58 @@
+[
+  {
+    "question": "Is Buster Posey on the SF Giants?",
+    "query": "world_series_champ_player(SF_Giants, buster_posey)",
+    "correct": false,
+    "normalized_query": "world_series_champ_player('SF Giants', buster_posey)",
+    "correct_normalized": true
+  },
+  {
+    "question": "Did the Dodgers win the 2014 World Series?",
+    "query": "world_series_champ2014(Dodgers)",
+    "correct": false,
+    "normalized_query": "world_series_champ2014(Dodgers)",
+    "correct_normalized": false
+  },
+  {
+    "question": "What position does Hunter Pence play?",
+    "query": "position(Hunter_Pence, Right_fielder)",
+    "correct": false,
+    "normalized_query": "position(hunter_pence, Right_fielder)",
+    "correct_normalized": true
+  },
+  {
+    "question": "Which players bat?",
+    "query": "player(buster_posey)",
+    "correct": false,
+    "normalized_query": "player(buster_posey)",
+    "correct_normalized": false
+  },
+  {
+    "question": "Who does Madison Bumgarner pitch to?",
+    "query": "pitching_to(Madison_Bumgarner, Catcher)",
+    "correct": false,
+    "normalized_query": "pitching_to(madison_bumgarner, Catcher)",
+    "correct_normalized": true
+  },
+  {
+    "question": "What position does the player nicknamed Panda play?",
+    "query": "fan_favorite_player_position(panda, panda)",
+    "correct": false,
+    "normalized_query": "fan_favorite_player_position(panda, panda)",
+    "correct_normalized": false
+  },
+  {
+    "question": "Which positions are part of the battery?",
+    "query": "field_location(Pos, Battery)",
+    "correct": false,
+    "normalized_query": "field_location(Pos, battery)",
+    "correct_normalized": true
+  },
+  {
+    "question": "Which players were on the 2014 World Series champion team?",
+    "query": "world_series_champ_player(Team, Player)",
+    "correct": true,
+    "normalized_query": "world_series_champ_player(Team, Player)",
+    "correct_normalized": true
+  }
+]
