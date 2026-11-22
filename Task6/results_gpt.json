@@ -1,0 +1,102 @@
+{
+  "zero-shot": [
+    {
+      "sentence": "The Giants are never pitching and batting at the same time.",
+      "gold": "G !(pitching & batting)",
+      "llm": "! (pitching & batting)",
+      "equivalent": false
+    },
+    {
+      "sentence": "The game eventually ends.",
+      "gold": "F game_over",
+      "llm": "G F game_over",
+      "equivalent": false
+    },
+    {
+      "sentence": "Once the game is over, it stays over.",
+      "gold": "G(game_over -> G game_over)",
+      "llm": "G (game_over -> F game_over)",
+      "equivalent": false
+    },
+    {
+      "sentence": "Whenever a runner gets on base, he eventually scores or is out.",
+      "gold": "G(on_base -> F(scores | out))",
+      "llm": "G (on_base -> F (scores | out))",
+      "equivalent": true
+    },
+    {
+      "sentence": "The Giants keep batting until there are three outs.",
+      "gold": "batting U three_outs",
+      "llm": "G (batting -> F three_outs)",
+      "equivalent": false
+    },
+    {
+      "sentence": "Right after strike three, the batter is out.",
+      "gold": "G(strike3 -> X out)",
+      "llm": "X (strike3 -> out)",
+      "equivalent": false
+    },
+    {
+      "sentence": "The Giants pitch again and again, forever.",
+      "gold": "G F pitching",
+      "llm": "G (pitching)",
+      "equivalent": false
+    },
+    {
+      "sentence": "The Giants never score while they are pitching.",
+      "gold": "G(pitching -> !scores)",
+      "llm": "G (pitching -> !scores)",
+      "equivalent": true
+    }
+  ],
+  "few-shot": [
+    {
+      "sentence": "The Giants are never pitching and batting at the same time.",
+      "gold": "G !(pitching & batting)",
+      "llm": "G !(pitching & batting)",
+      "equivalent": true
+    },
+    {
+      "sentence": "The game eventually ends.",
+      "gold": "F game_over",
+      "llm": "F game_over",
+      "equivalent": true
+    },
+    {
+      "sentence": "Once the game is over, it stays over.",
+      "gold": "G(game_over -> G game_over)",
+      "llm": "G(game_over -> F game_over)",
+      "equivalent": false
+    },
+    {
+      "sentence": "Whenever a runner gets on base, he eventually scores or is out.",
+      "gold": "G(on_base -> F(scores | out))",
+      "llm": "G(on_base -> F(scores | out))",
+      "equivalent": true
+    },
+    {
+      "sentence": "The Giants keep batting until there are three outs.",
+      "gold": "batting U three_outs",
+      "llm": "G(batting U three_outs)",
+      "equivalent": false
+    },
+    {
+      "sentence": "Right after strike three, the batter is out.",
+      "gold": "G(strike3 -> X out)",
+      "llm": "G(X(strike3 -> X(out)))",
+      "equivalent": false
+    },
+    {
+      "sentence": "The Giants pitch again and again, forever.",
+      "gold": "G F pitching",
+      "llm": "G F pitching",
+      "equivalent": true
+    },
+    {
+      "sentence": "The Giants never score while they are pitching.",
+      "gold": "G(pitching -> !scores)",
+      "llm": "G(pitching -> X(!scores))",
+      "equivalent": false
+    }
+  ]
+}
