@@ -16,7 +16,7 @@ TESTS = [  # (question, hand-written query, expected answer)
     ("Does Klay Thompson play off the ball?", "off_ball(klay_thompson)", True),
     ("Does Stephen Curry play off the ball?", "off_ball(stephen_curry)", False),
     ("Does Stephen Curry pass to Zaza Pachulia?", "passing_to(stephen_curry, zaza_pachulia)", True),
-    ("Which fan favorite plays small forward?", "fan_favorite_player_position(slim_reaper, 'SF')", True),
+    ("Does the fan favorite Slim Reaper play small forward?", "fan_favorite_player_position(slim_reaper, 'SF')", True),
     ("Was Draymond Green on the 2018 NBA champion team?", "nba_champ_player('SF Warriors', draymond_green)", True),
     ("Are Stephen Curry and Klay Thompson backcourt mates?", "backcourt_mates(stephen_curry, klay_thompson)", True),
     ("Are Stephen Curry and Draymond Green backcourt mates?", "backcourt_mates(stephen_curry, draymond_green)", False),
